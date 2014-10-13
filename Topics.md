@@ -4,6 +4,8 @@
 
 ## So sah die Wand aus
 ![](https://raw.githubusercontent.com/htw-imi-webapplications/bentobox/master/images/class-01/topicsbento-left-800.JPG)
+![](https://raw.githubusercontent.com/htw-imi-webapplications/bentobox/master/images/class-01/topicsbento-middle-800.JPG)
+![](https://raw.githubusercontent.com/htw-imi-webapplications/bentobox/master/images/class-01/topicsbento-right-800.JPG)
 ### Storage
 * NoSQL 11
 * PostgresSQL (+ MySQL) 6
