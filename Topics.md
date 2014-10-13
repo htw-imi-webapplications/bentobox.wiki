@@ -3,7 +3,7 @@
 ## Meine Zusammenfassung
 
 ## So sah die Wand aus
-
+![](https://raw.githubusercontent.com/htw-imi-webapplications/bentobox/master/images/class-01/topicsbento-left-800.JPG)
 ### Storage
 * NoSQL 11
 * PostgresSQL (+ MySQL) 6
