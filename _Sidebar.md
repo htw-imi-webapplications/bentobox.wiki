@@ -1,0 +1,1 @@
+This is the wiki for the course ["Webapplications" in the master's program Media and Computing at HTW Berlin](http://bkleinen.github.io/webapplications/).
