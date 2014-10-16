@@ -10,7 +10,6 @@
 jukebox gramobot | node, express | johannes dirr, gregor jahn, stephan lindauer|
 |Wohnungs-Nebenkosten-Tool|Laravel oder Symfony|Felix Griewald, Christian Neubauer|
 |Run Tracking|Play|Sarah Schölzel, Malte Bennewitz|
-|Dating Platform|Parse.com, AngularJS|Tine Wiederer, Michael Haß, Eddy Löwen|
 |Media Library|(Cake) PHP, JS, (AJAX,) Responsive Webdesign|Anne Körner|
 |Mastermind|HTML5|Pascal Pflüger, Tom Gnepper, Lars Görlitzer|
 |Reiseberichte|Ruby on Rails, Bootstrap|Manuel Rother, Christoph Franke
