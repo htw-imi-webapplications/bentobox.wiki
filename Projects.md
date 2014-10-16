@@ -3,7 +3,8 @@
 
 |Thema|Technology|Group Members|
 |:----|:---------|:------------|
-|Reisepartner Suche |Mean-Stack| ... |
+|Reisepartner Suche |Mean-Stack| René Bannat, Stefan Schwartze, +1 https://studi.f4.htw-berlin.de/~s0549630/Farally2.pdf |
+|I Bet Less - Crowd Fun Ding |offen| René Bannat, +2 http://prezi.com/4_hvao3tctim/?utm_campaign=share&utm_medium=copy |
 |Collaborative Scala Worksheets|Scala Play, Angular|Stefan Meiwald, Peter Gerhard, Dima Ignatiev|
 |The Design Compass|Ruby on Rails|Johannes Engl|
 |besseres Mitfahrgelegenheitsportal | J2EE, AJAX / REST, JQuery | Sebastian Renner, Marco Seidler, Sascha Feldmann |
