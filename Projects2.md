@@ -4,7 +4,7 @@
 |Thema|Technology|Group Members|
 |:----|:---------|:------------|
 |Reisepartner Suche |Mean-Stack| ... |
-|The Design Compass|Ruby on Rails|Johannes Engl, Tim Bachmann|
+|[The Design Compass](http://thedesigncompass.com/mockup.html)|Ruby on Rails|Johannes Engl, Tim Bachmann, +1|
 |Lernapp für Medizinstudenten|JS, RESTful, Java, Maven| Ludwig Dohrmann, Markus Föllmer, Igor Martens|
 |Dating Platform|Parse.com, AngularJS|Tine Wiederer, Michael Haß, Eddy Löwen|
 
