@@ -4,7 +4,7 @@
 |Thema|Technology|Group Members|
 |:----|:---------|:------------|
 |Reisepartner Suche |Mean-Stack| ... |
-|Collaborative Scala Worksheets|Scala Play, Angular|Stefan Meiwald, Peter Gerhard|
+|Collaborative Scala Worksheets|Scala Play, Angular|Stefan Meiwald, Peter Gerhard, Dima Ignatiev|
 |The Design Compass|Ruby on Rails|Johannes Engl|
 |besseres Mitfahrgelegenheitsportal | J2EE, AJAX / REST, JQuery | Sebastian Renner, Marco Seidler, Sascha Feldmann |
 jukebox gramobot (node express) - johannes dirr, gregor jahn, stephan lindauer|
