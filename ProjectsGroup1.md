@@ -12,7 +12,6 @@ jukebox gramobot | node, express | johannes dirr, gregor jahn, stephan lindauer|
 |Run Tracking|Play|Sarah Schölzel, Malte Bennewitz|
 |Media Library|(Cake) PHP, JS, (AJAX,) Responsive Webdesign|...|
 |Mastermind|HTML5|Pascal Pflüger, Tom Gnepper, Lars Görlitzer|
-|Reiseberichte|Ruby on Rails, Bootstrap|Manuel Rother, Christoph Franke
 |Webcrawler for Website Structure Analyzing|Python|Stefan Löblich, Eva-Maria Rolfes|
 |Learning diary tool|php, jquery|Michael Möhlihs, Anton Schmidt|
 
