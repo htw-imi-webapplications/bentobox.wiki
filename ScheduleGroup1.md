@@ -44,7 +44,7 @@ General Topics
 |11     |51     |18/12/2015|Sprint Planning             |                         |          |                                                               |
 |12     |02     |08/01/2015|                            |                         |          |                                                               |
 |13     |03     |15/01/2015|Review                      |                         |          |                                                               |
-|14     |04     |22/01/2015|Sprint Planning             |                         | Rene Bannat, Stefan Schwartze         |                                                               |
+|14     |04     |22/01/2015|Sprint Planning             |     node.js                    | Rene Bannat, Stefan Schwartze         |                                                               |
 |15     |05     |29/01/2015|                            |                         |          |                                                               |
 |16     |06     |06/02/2015|Review                      |                         |          |                                                               |
 |17     |07     |12/02/2015|Retrospective               |                         |          |                                                               |
