@@ -48,10 +48,3 @@ General Topics
 |15     |05     |29/01/2015|                            |Usability Tests|          |                                                               |
 |16     |06     |06/02/2015|Review                      |                         |          |                                                               |
 |17     |07     |12/02/2015|Retrospective               |                         |          |                                                               |
-
-Groups
-===================
-
-|Number   |Topic     |Idea  |Technologies                        |Members            |
-|:------|:------|:------   |:-----                      |:------                  |
-| 1     | besseres Mitfahrgelegenheitsportal | optimierte Routenfindung mit zentraler Map, automatisierte Preisvorschläge | J2EE, AJAX / REST, JQuery | Sebastian Renner, Marco Seidler, Sascha Feldmann |
