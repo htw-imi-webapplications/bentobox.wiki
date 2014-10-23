@@ -5,7 +5,7 @@
 1. 
 1. 
 1. 
-1. Scaling
+1. 
 1. Meteor Framework
 1. 
 1. 
@@ -44,7 +44,7 @@ General Topics
 |11     |51     |18/12/2015|Sprint Planning             |Node.js |          |                                                               |
 |12     |02     |08/01/2015|                            |Angular.js,Ajax|          |                                                               |
 |13     |03     |15/01/2015|Review                      |PostgresSQL (+ MySQL)|          |                                                               |
-|14     |04     |22/01/2015|Sprint Planning             |Deployment|      |                                                               |
+|14     |04     |22/01/2015|Sprint Planning             |Deployment + Scaling|      |                                                               |
 |15     |05     |29/01/2015|                            |Usability Tests|          |                                                               |
 |16     |06     |06/02/2015|Review                      |                         |          |                                                               |
 |17     |07     |12/02/2015|Retrospective               |                         |          |                                                               |
