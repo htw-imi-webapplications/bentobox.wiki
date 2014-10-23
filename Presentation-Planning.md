@@ -36,7 +36,7 @@ General Topics
 |3      |43     |23/10/2014|Web Projekt Themen festlegen|Ruby on Rails            |B. Kleinen|                                                               |
 |4      |44     |30/10/2014|Backlogs                    |Tools                    |          |                                                               |
 |5      |45     |06/11/2014|Sprint Planning             |                         |          |                                                               |
-|6      |46     |13/11/2014|Q&A - oder: World Usability Day?                        | http://2014.wud-berlin.de/ |          |                                                               |
+|6      |46     |13/11/2014|Q&A - oder: World Usability Day?                      | http://2014.wud-berlin.de/ |      |                                      |
 |7      |47     |20/11/2014|Review, Backlog Grooming    |                         |          |                                                               |
 |8      |48     |27/11/2014|Sprint Planning             |                         |          |                                                               |
 |9      |49     |04/12/2014|                            |                         |          |                                                               |
