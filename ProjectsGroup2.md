@@ -8,3 +8,4 @@
 |Dating Platform|Parse.com, AngularJS|Tine Wiederer, Michael Haß, Eddy Löwen|
 |jukebox gramobot| node, express...|johannes dirr, gregor jahn, stephan lindauer|
 |Reiseberichte|Ruby on Rails, Bootstrap|Manuel Rother, Christoph Franke|
+|Language partner platform|Ruby on Rails|Diego Mora Cespedes|
