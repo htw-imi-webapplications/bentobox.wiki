@@ -6,5 +6,5 @@
 |Lernapp für Medizinstudenten                                 |JS, RESTful, Java, Maven|Ludwig Dohrmann, Markus Föllmer, Igor Martens|
 |Dating Platform                                              |Parse.com, AngularJS    |Tine Wiederer, Michael Haß, Eddy Löwen       |
 |jukebox gramobot                                             |node, express...        |johannes dirr, gregor jahn, stephan lindauer |
-|Reiseberichte                                                |Ruby on Rails, Bootstrap|Manuel Rother, Christoph Franke              |
+|[Reiseberichte](https://github.com/htw-imi-webapplications/bentobox/wiki/Reiseberichte)|Ruby on Rails, Bootstrap|Manuel Rother, Christoph Franke              |
 |Language partner platform                                    |Ruby on Rails           |Diego Mora Cespedes                          |
