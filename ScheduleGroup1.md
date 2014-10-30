@@ -1,4 +1,3 @@
-
 General Topics
 ===================
 - Security, Security, Security
@@ -15,7 +14,7 @@ General Topics
 |8      |48     |27/11/2014|Sprint Planning                 |Websockets - Long Polling / Comet|                             |                                                               |
 |9      |49     |04/12/2014|                                |Responsive Web Design, Rest      |                             |                                                               |
 |10     |50     |11/12/2014|Review                          |Node.js                          |Rene Bannat, Stefan Schwartze|                                                               |
-|11     |51     |18/12/2015|Sprint Planning                 |Node.js                          |                             |                                                               |
+|11     |51     |18/12/2015|Sprint Planning                 |Node.js                          |Marco Seidler, Sascha Feldmann                             |                                                               |
 |12     |02     |08/01/2015|                                |Angular.js,Ajax                  |                             |                                                               |
 |13     |03     |15/01/2015|Review                          |PostgresSQL (+ MySQL)            |                             |                                                               |
 |14     |04     |22/01/2015|Sprint Planning                 |Deployment + Scaling             |                             |                                                               |
