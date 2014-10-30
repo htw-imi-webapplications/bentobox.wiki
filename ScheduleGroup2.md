@@ -3,7 +3,7 @@
 1.
 1. NoSQL
 1. 
-1. Usability Tests
+1. 
 1. Deployment
 1. Scaling
 1. 
@@ -42,8 +42,8 @@ General Topics
 |9      |49     |04/12/2014|                            |Responsive Web Design    |          |                                                               |
 |10     |50     |11/12/2014|Review                      |Https (v.a. Server Installation)|          |                                                               |
 |11     |51     |18/12/2015|Sprint Planning             |                         |          |                                                               |
-|12     |02     |08/01/2015|                            | Meteor                  |          |                                                               |
-|13     |03     |15/01/2015|Review                      ||          |                                                               |
+|12     |02     |08/01/2015|                            |Meteor                   |          |                                                               |
+|13     |03     |15/01/2015|Review                      |Usability Tests|         |                                                               |
 |14     |04     |22/01/2015|Sprint Planning             |                         |          |                                                               |
 |15     |05     |29/01/2015|                            |HTML5                    |          |                                                               |
 |16     |06     |06/02/2015|Review                      |                         |          |                                                               |
