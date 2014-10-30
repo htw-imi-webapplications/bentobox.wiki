@@ -16,7 +16,7 @@ General Topics
 |10     |50     |11/12/2014|Review                          |Node.js                          |Rene Bannat, Stefan Schwartze|                                                               |
 |11     |51     |18/12/2015|Sprint Planning                 |Node.js                          |Marco Seidler, Sascha Feldmann                             |                                                               |
 |12     |02     |08/01/2015|                                |Angular.js,Ajax                  |                             |                                                               |
-|13     |03     |15/01/2015|Review                          |PostgresSQL (+ MySQL)            |                             |                                                               |
+|13     |03     |15/01/2015|Review                          |PostgresSQL (+ MySQL)            |Sebastian Renner                             |                                                               |
 |14     |04     |22/01/2015|Sprint Planning                 |Deployment + Scaling             |                             |                                                               |
 |15     |05     |29/01/2015|                                |Usability Tests                  |                             |                                                               |
 |16     |06     |06/02/2015|Review                          |                                 |                             |                                                               |
