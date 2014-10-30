@@ -1,3 +1,7 @@
+## Appointments for Presentations
+
+* Please use [this wiki page](https://github.com/bkleinen/bkleinen.github.io/wiki)
+to schedule your appointment.
 
 ## Group 1
 * [Schedule for Group 1](ScheduleGroup1)

@@ -1,20 +1,28 @@
-# Topics
-1. Sicherheitslücken
-1. Https 11 (v.a. Server Installation)
-1. 
-1. 
-1. 
-1. 
-1. 
-1. Meteor Framework
-1. 
-1. 
-1. 
-1. 
-1. 
-1. Security (HTTPs)
-1. 
-1. 
+
+General Topics
+===================
+- Security, Security, Security
+
+|Week   |KW     |Thursday  |Orga                            |Lecture Topic                    |Group                        |Source                                                         |
+|:------|:------|:------   |:-----                          |:------                          |:------                      |:------                                                        |
+|1      |41     |10/10/2014|                                |Intro to Web Applications        |                             |[bentobox](https://github.com/htw-imi-webapplications/bentobox)|
+|2      |42     |16/10/2014|Referatsthemen festlegen        |Projekt Topics Pitch             |                             |                                                               |
+|3      |43     |23/10/2014|Web Projekt Themen festlegen    |Ruby on Rails                    |B. Kleinen                   |                                                               |
+|4      |44     |30/10/2014|Backlogs                        |Tools                            |B. Kleinen                    |                                                               |
+|5      |45     |06/11/2014|Sprint Planning                 |HTML5                            |                             |                                                               |
+|6      |46     |13/11/2014|Q&A - oder: World Usability Day?|http://2014.wud-berlin.de/       |                             |                                                               |
+|7      |47     |20/11/2014|Review, Backlog Grooming        |NoSQL                            |                             |                                                               |
+|8      |48     |27/11/2014|Sprint Planning                 |Websockets - Long Polling / Comet|                             |                                                               |
+|9      |49     |04/12/2014|                                |Responsive Web Design, Rest      |                             |                                                               |
+|10     |50     |11/12/2014|Review                          |Node.js                          |Rene Bannat, Stefan Schwartze|                                                               |
+|11     |51     |18/12/2015|Sprint Planning                 |Node.js                          |                             |                                                               |
+|12     |02     |08/01/2015|                                |Angular.js,Ajax                  |                             |                                                               |
+|13     |03     |15/01/2015|Review                          |PostgresSQL (+ MySQL)            |                             |                                                               |
+|14     |04     |22/01/2015|Sprint Planning                 |Deployment + Scaling             |                             |                                                               |
+|15     |05     |29/01/2015|                                |Usability Tests                  |                             |                                                               |
+|16     |06     |06/02/2015|Review                          |                                 |                             |                                                               |
+|17     |07     |12/02/2015|Retrospective                   |                                 |                             |                                                               |
+
 
 
 Topics - general Thoughts
@@ -25,26 +33,9 @@ Topics - general Thoughts
 * **Security should be part of all topics**
 
 
-General Topics
-===================
-- Security, Security, Security
 
-|Week   |KW     |Thursday  |Orga                        |Lecture Topic            |Group     |Source                                                         |
-|:------|:------|:------   |:-----                      |:------                  |:------   |:------                                                        |
-|1      |41     |10/10/2014|                            |Intro to Web Applications|          |[bentobox](https://github.com/htw-imi-webapplications/bentobox)|
-|2      |42     |16/10/2014|Referatsthemen festlegen    |Projekt Topics Pitch     |          |                                                               |
-|3      |43     |23/10/2014|Web Projekt Themen festlegen|Ruby on Rails            |B. Kleinen|                                                               |
-|4      |44     |30/10/2014|Backlogs                    |Tools                    |          |                                                               |
-|5      |45     |06/11/2014|Sprint Planning             |HTML5|          |                                                               |
-|6      |46     |13/11/2014|Q&A - oder: World Usability Day?                      | http://2014.wud-berlin.de/ |      |                                      |
-|7      |47     |20/11/2014|Review, Backlog Grooming    |NoSQL|          |                                                               |
-|8      |48     |27/11/2014|Sprint Planning             |Websockets - Long Polling / Comet|          |                                                               |
-|9      |49     |04/12/2014|                            |Responsive Web Design, Rest|          |                                                               |
-|10     |50     |11/12/2014|Review                      |Node.js|    Rene Bannat, Stefan Schwartze             |                                                        |
-|11     |51     |18/12/2015|Sprint Planning             |Node.js |          |                                                               |
-|12     |02     |08/01/2015|                            |Angular.js,Ajax|          |                                                               |
-|13     |03     |15/01/2015|Review                      |PostgresSQL (+ MySQL)|          |                                                               |
-|14     |04     |22/01/2015|Sprint Planning             |Deployment + Scaling|      |                                                               |
-|15     |05     |29/01/2015|                            |Usability Tests|          |                                                               |
-|16     |06     |06/02/2015|Review                      |                         |          |                                                               |
-|17     |07     |12/02/2015|Retrospective               |                         |          |                                                               |
+# Leftovers
+1. Sicherheitslücken
+1. Https 11 (v.a. Server Installation)
+1. Meteor Framework
+1. Security (HTTPs)
