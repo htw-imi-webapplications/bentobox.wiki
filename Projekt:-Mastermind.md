@@ -3,7 +3,7 @@ Tom Gnepper, Lars Görlitzer, Pascal Pflüger
 
 # Backlog
 
-## Rollen:
+## Rollen
 * Spieler, welcher die Kombination erraten muss (kurz player)
 * Spieler, welcher die Kombination vorgibt und nach jeder Runde auswertet (kurz Mastermind)
 
