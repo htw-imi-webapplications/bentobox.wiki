@@ -9,6 +9,7 @@ Tom Gnepper, Lars Görlitzer, Pascal Pflüger
 
 ## User Stories
 
+* As a player, I can choose between starting a single player game, starting a mutiplayer game or viewing the highscore.
 * As a player, I can see the board when I start the game.
 * As a player, I can use a high score consisting of time and turns needed to guess the right combination.
 * As a player, I can choose between playing a game vs a Mastermind (other player) or an AI based player, which is playing automatically.
