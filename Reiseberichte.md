@@ -16,4 +16,5 @@ Manuel Rother, Christoph Franke
 * Als Autor kann ich zu meinen Berichten Videos hinzufügen, um meine Reise auch in bewegten Bildern darstellen zu können
 * Als Autor kann ich meinen Bericht optisch individuell gestalten, um den Inhalt des Berichts visuell zu unterstreichen und mich von anderen Berichten abzusetzen
 * Als Leser kann ich Reiseberichte bewerten, um andere Leser auf den Bericht aufmerksam zu machen bzw. sie zu warnen
-* Als Leser kann ich Kommentare zu Berichten verfassen, um meine Meinung kundzutun 
+* Als Leser kann ich Kommentare zu Berichten verfassen, um meine Meinung kundzutun
+* Als Autor kann ich meine Reiseroute auf einer Karte eintragen
