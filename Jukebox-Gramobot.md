@@ -1,7 +1,7 @@
-# Social Jukebox
+### Social Jukebox
 Johannes dirr, Gregor jahn, Stephan lindauer
 
-## User Stories
+#### User Stories
 
 1. As a (party)host I would like to create a channel, to give users the ability to push tracks into it
 2. As a user I would like to listen to a channel
