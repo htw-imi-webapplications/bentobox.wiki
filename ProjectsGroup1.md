@@ -2,7 +2,7 @@
 
 |Thema                                     |Technology                                  |Group Members                                                                          |
 |:----                                     |:---------                                  |:------------                                                                          |
-|Reisepartner Suche                        |Mean-Stack                                  |René Bannat, Stefan Schwartze, +1 https://studi.f4.htw-berlin.de/~s0549630/Farally2.pdf|
+|Reisepartner Suche                        |Mean-Stack                                  |René Bannat, Stefan Schwartze|
 |Collaborative Scala Worksheets            |Scala Play, Angular                         |Stefan Meiwald, Peter Gerhard, Dima Ignatiev                                           |
 |besseres Mitfahrgelegenheitsportal, User Stories:[User Stories](https://github.com/htw-imi-webapplications/bentobox/wiki/Projekt:-Mitfahrgelegenheitsportal) Projekt:-Mitfahrgelegenheitsportal        |J2EE, AJAX / REST, JQuery                   |Sebastian Renner, Marco Seidler, Sascha Feldmann                                       |
 |Wohnungs-Nebenkosten-Tool                 |Laravel oder Symfony                        |Felix Griewald, Christian Neubauer, Anne Körner                                        |
