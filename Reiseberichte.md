@@ -7,6 +7,7 @@ Manuel Rother, Christoph Franke
 
 ## Backlog
 
+* Einarbeitung
 * Als Autor kann ich Reiseberichte verfassen und abspeichern, damit ich meine Erlebnisse und Reiseerfahrungen mit anderen teilen kann
 * Als Leser kann ich alle Reiseberichte auflisten, um mir einen Überblick über die existierenden Berichte zu verschaffen
 * Als Leser kann ich einzelne Reiseberichte auswählen und anzeigen, wenn ich mehr über die Reise erfahren will
