@@ -10,4 +10,4 @@
 |Mastermind                                |HTML5                                       |Pascal Pflüger, Tom Gnepper, Lars Görlitzer                                            |
 |Webcrawler for Website Structure Analyzing|Python                                      |Stefan Löblich, Eva-Maria Rolfes                                                       |
 |Learning diary tool                       |php, jquery                                 |Michael Möhlihs, Anton Schmidt                                                         |
-|Lernapp für Medizinstudenten                                 |JS, RESTful, Java, Maven|Ludwig Dohrmann, Markus Föllmer, Igor Martens|
+|Lernapp für Medizinstudenten                                 |JavaScript, angularJS, RESTful, Java, Maven, Tomcat, Spring|Ludwig Dohrmann, Markus Föllmer, Igor Martens|
