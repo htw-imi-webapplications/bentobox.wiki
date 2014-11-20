@@ -6,4 +6,3 @@
 |Dating Platform (https://trello.com/b/41Jdp6V8/lovegame-web)                                              |Parse.com, AngularJS    |Tine Wiederer, Michael Haß, Eddy Löwen       |
 |[jukebox gramobot](https://github.com/htw-imi-webapplications/bentobox/wiki/Projekt:-Gramobot)                                             |node, express...        |johannes dirr, gregor jahn, stephan lindauer |
 |[Reiseberichte](https://github.com/htw-imi-webapplications/bentobox/wiki/Reiseberichte)|Ruby on Rails, Bootstrap|Manuel Rother, Christoph Franke              |
-|Language partner platform                                    |Ruby on Rails           |                          |
