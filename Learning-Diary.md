@@ -46,3 +46,5 @@ Project Backlog
 (either only Stories that are not yet started or, if included,
 clearly marked as done / been part of a sprint)
 (Prioritized for Business Value)
+
+[Project zip file](https://www.dropbox.com/s/9rauhvnghcgsiou/learningdiary_2014_12_17.zip?dl=0)
