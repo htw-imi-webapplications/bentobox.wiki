@@ -26,7 +26,7 @@ General Topics
 |11     |51     |18/12/2015|Sprint Planning                 |                                |          |                                                               |
 |12     |02     |08/01/2015|                                |Meteor                          |          |                                                               |
 |13     |03     |15/01/2015|Review                          |Usability Tests                 |          |                                                               |
-|14     |04     |22/01/2015|Sprint Planning                 |Deployment                      |          |                                                               |
+|14     |04     |22/01/2015|Sprint Planning                 |Node.js                      |          |                                                               |
 |15     |05     |29/01/2015|                                |HTML5                           |          |                                                               |
 |16     |06     |06/02/2015|Review                          |                                |          |                                                               |
 |17     |07     |12/02/2015|Retrospective                   |                                |          |                                                               |
