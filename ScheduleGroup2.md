@@ -24,7 +24,7 @@ General Topics
 |9      |49     |04/12/2014|                                |Responsive Web Design           |          |                                                               |
 |10     |50     |11/12/2014|Review                          |Https (v.a. Server Installation)|          |                                                               |
 |11     |51     |18/12/2015|Sprint Planning                 |                                |          |                                                               |
-|12     |02     |08/01/2015|                                |Meteor                          |          |                                                               |
+|12     |02     |08/01/2015|                                |Meteor                          | Dirr, Jahn         | [wt1_meteorDemo](https://github.com/johdirr/wt1_meteorDemo)                                                              |
 |13     |03     |15/01/2015|Review                          |Usability Tests                 |          |                                                               |
 |14     |04     |22/01/2015|Sprint Planning                 |Node.js                      |          |                                                               |
 |15     |05     |29/01/2015|                                |HTML5                           |          |                                                               |
